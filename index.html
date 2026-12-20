@@ -185,6 +185,11 @@
 <p>Continuous covariates use Hedges’ g (with the WWC small-sample correction); binary covariates (numeric <code>0/1</code>, logical, or two-level factor) use the WWC Cox index. <code><a href="reference/wwc_summary.html">wwc_summary()</a></code> collapses the covariate table into an overall verdict. Beyond baseline equivalence, <code><a href="reference/attrition.html">attrition()</a></code> and <code><a href="reference/attrition_boundary.html">attrition_boundary()</a></code> report and classify sample attrition against the WWC boundary, <code><a href="reference/cluster_correction.html">cluster_correction()</a></code> computes the WWC clustering correction for mismatched analyses, <code><a href="reference/wwc_rating.html">wwc_rating()</a></code> returns the group-design study rating, and <code><a href="reference/wwc_robustness.html">wwc_robustness()</a></code> reports whether a baseline-equivalence verdict holds up under defensible alternative computations.</p>
 </div>
 <div class="section level2">
+<h2 id="how-it-was-made">How it was made<a class="anchor" aria-label="anchor" href="#how-it-was-made"></a>
+</h2>
+<p>I decided what baselinr does and how it applies the WWC standards, and I’m responsible for it. The code, tests and documentation were written by an AI coding assistant, under my direction. If you spot a problem, please open an issue.</p>
+</div>
+<div class="section level2">
 <h2 id="citation">Citation<a class="anchor" aria-label="anchor" href="#citation"></a>
 </h2>
 <p>If you use baselinr in your work, please cite it: run <code>citation("baselinr")</code> in R for the full reference, or use the “Cite this repository” button on GitHub. If you use baselinr in research or practice, I would love to hear about it: <a href="mailto:zl1212@uw.edu" class="email">zl1212@uw.edu</a>.</p>
