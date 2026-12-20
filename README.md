@@ -103,6 +103,13 @@ returns the group-design study rating, and `wwc_robustness()` reports
 whether a baseline-equivalence verdict holds up under defensible
 alternative computations.
 
+## How it was made
+
+I decided what baselinr does and how it applies the WWC standards, and
+I'm responsible for it. The code, tests and documentation were written
+by an AI coding assistant, under my direction. If you spot a problem,
+please open an issue.
+
 ## Citation
 
 If you use baselinr in your work, please cite it: run
